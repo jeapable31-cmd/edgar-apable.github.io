@@ -1,0 +1,42 @@
+
+<section id="testimonials" style="padding:40px;">
+<h2>Testimonials</h2>
+<div class="slider" style="position:relative;max-width:800px;margin:auto;">
+  <div class="slide"><img src="Satish page 1 Feed back.png" style="width:100%;border-radius:10px;"></div>
+  <div class="slide"><img src="Satish page 2 Fedd back.png" style="width:100%;border-radius:10px;"></div>
+  <div class="slide"><pre style="white-space:pre-wrap;background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);max-height:400px;overflow:auto;">Delivered-To: je.apable31@gmail.com
+Received: by 2002:a05:7000:4259:b0:79c:db10:7413 with SMTP id y25csp2893661mac;
+        Sun, 16 Nov 2025 14:48:43 -0800 (PST)
+X-Forwarded-Encrypted: i=3; AJvYcCXh5o9fcb6XpPZ8HoG/lQgeksjYIgkv4F2aumcRAmV5nIfxBUFvfDogFt/He1IjWRK6pUf3xDH3ybDVLA==@gmail.com
+X-Google-Smtp-Source: AGHT+IHSzpevkR/ePZ0IXvIbR/2i86jFp12H9RJRth4uprNEn7LGEeIPtgvu021r4E656fXkFzU5
+X-Received: by 2002:a05:6a20:9190:b0:35e:fedb:ab47 with SMTP id adf61e73a8af0-35efedbaeb9mr2601159637.29.1763333323557;
+        Sun, 16 Nov 2025 14:48:43 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1763333323; cv=pass;
+        d=google.com; s=arc-20240605;
+        b=ZY/bRUS/UeWB/DLZgqL6N+MU9d2dqVI9bo++it5hHywZsiHrlx6H2CGR3IU05GhBr+
+         2rlJwt9tmzc5WLDs37nAZMff03iQczuOusgYKGCLbFm0DtuzIGL6bRbf0oULXbqcNcBO
+         H38Qo/ireN31cVJ92hlN8mNamex7WQMksMH3Kn41EjHJXI3Z9K0x2nsYqpy0kZlVKjAl
+         yJ4lSwOMQew4axV5sdmt3kic1zZp+GghsNl73N4LUMKj2t/9VKTQCXkl814Z2OuP04PF
+         iN05fGxjwwgh/pYQK3RbfkelRen3D/j2aJ31twP+z500g/u/1qrQth7fyioZbsdzzE9o
+         ttAw==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:msip_labels:content-language:accept-language
+         :message-id:date:thread-index:thread-topic:subject:to:from
+         :dkim-signature;
+        bh=fl/oiyujLKk7YaN0/9JFNJ1dC+WtLw2Yuw+3C1dEoQM=;
+        fh=adHgkoPuzat6/opdIbRteD5U5AwrNHEzgZkd/POfsTs=;
+        b=fRvznGuvpWfo1lpMZmN2kFllgfo6rEWttCfwao9soPmDFGxHbwIljsDv5bz7w6k+en
+       </pre></div>
+</div>
+<script>
+let idx=0;
+const slides=document.querySelectorAll('.slide');
+function show(){
+  slides.forEach(s=>s.style.display='none');
+  idx=(idx+1)%slides.length;
+  slides[idx].style.display='block';
+}
+setInterval(show,4000);
+show();
+</script>
+</section>
